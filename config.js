@@ -1,4 +1,4 @@
 window.CFG = {
-  url: "https://<project-id>.supabase.co",
+  url: "https://wasykvrdvrvbcabnpbhy.supabase.co",
   key: "sb_publishable_..."
 };
